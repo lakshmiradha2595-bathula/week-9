@@ -1,0 +1,21 @@
+#include<stdio.h>
+void main()
+{
+int sub[5],i,min,max;
+printf("\n enter the 1st array elements");
+for(i=0;i<=4;i++)
+{
+scanf("%d  ",&sub[i]);
+}
+max=sub[0];
+min=sub[0];
+for(i-0;i<=4;i++)
+{
+if(sub[i]>sub[i+1])
+min=sub[i+1];
+if(sub[i]<sub[i+1])
+max=sub[i+1];
+}
+printf("the min num is=%d",min);
+printf("the max numis=%d",max);
+}
